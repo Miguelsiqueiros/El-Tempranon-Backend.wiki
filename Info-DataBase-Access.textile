@@ -1,0 +1,24 @@
+MongoDB Users
+
+DB User: tempranonDB
+Db Password: yVMIYnInqyxNIcdg
+Permissions: readWriteAnyDatabase
+
+
+Connection String Only
+mongodb+srv://tempranonDB:<yVMIYnInqyxNIcdg>@clustertempranon-2opbs.mongodb.net/test?retryWrites=true&w=majority
+
+Connection String With Password (Replace <password> with the password for the tempranonDB user)
+mongodb+srv://tempranonDB:<password>@clustertempranon-2opbs.mongodb.net/test?retryWrites=true&w=majority
+
+Full Driver Example
+const MongoClient = require('mongodb').MongoClient;
+const uri = "mongodb+srv://tempranonDB:<yVMIYnInqyxNIcdg>@clustertempranon-2opbs.mongodb.net/test?retryWrites=true&w=majority";
+const client = new MongoClient(uri, { useNewUrlParser: true });
+client.connect(err => {
+  const collection = client.db("TempranonDB").collection("User");
+
+  // perform actions on the collection object
+
+  client.close();
+});
