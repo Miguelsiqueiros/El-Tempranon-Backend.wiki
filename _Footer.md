@@ -8,4 +8,4 @@
 
 # Coding styles
 
-Follow Microsoft's coding styles [guideline](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
+Follow the link's coding styles guide [guideline](https://docs.npmjs.com/misc/coding-style.html).
