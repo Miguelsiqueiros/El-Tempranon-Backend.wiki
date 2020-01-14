@@ -8,4 +8,4 @@
 
 # Coding styles
 
-Follow the link's coding styles guide [guideline](https://docs.npmjs.com/misc/coding-style.html).
+Follow the link's coding styles [guideline](https://docs.npmjs.com/misc/coding-style.html).
